@@ -66,7 +66,19 @@ img{
     justify-content: space-around;
     align-items: center;
 }
-div{
+#about h3{
+    margin-left: 10px;
+   font-size: 25px;
+   font-weight: bold;
+   font-family: "Caveat", sans-serif;
+   font-optical-sizing: auto;
+   font-style: normal;
+   border: 2px solid tomato;
+   padding: 5px;
+   border-radius: 6px;
+   color: gold;
+}
+main div{
     display: flex;
     flex-direction: column;
     margin: 8px;
@@ -175,15 +187,28 @@ button{
     height: 61px;
 }
 footer{
-    height: 80px;
+    height: 200px;
     display: flex;
+    justify-content: space-evenly;
     align-items: center;
-    justify-content: center;
     background-color:rgb(235, 14, 80) ;
+    
 }
-h5{
+.useful-links h3{
     color: white;
     font-size: 30px;
     font-weight: bold;
+    border: none;
+}
+ .icons{
+      width: 600px;
+      display: flex;
+      justify-content: space-around;
+     list-style: none;
+}
+
+footer .icons i{
+    font-size: 40px;
+    color: white;
     
 }
